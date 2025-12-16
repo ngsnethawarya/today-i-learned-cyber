@@ -1,2 +1,1 @@
-# today-i-learned-cyber
-Add note about DNS poisoning
+Short daily cybersecurity learnings. No polish
